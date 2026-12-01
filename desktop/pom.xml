@@ -17,17 +17,17 @@
         <!-- exec:java ejecuta DevDatabase; se cambia con -Dexec.mainClass=... (p. ej. DbMigrate) -->
         <exec.mainClass>mx.bisuni.desktop.dev.DevDatabase</exec.mainClass>
 
-        <javafx.version>21.0.13</javafx.version>
-        <postgresql.version>42.7.14</postgresql.version>
+        <javafx.version>21.0.13.1</javafx.version>
+        <postgresql.version>42.7.15</postgresql.version>
         <hikari.version>7.1.0</hikari.version>
         <bcrypt.version>0.10.2</bcrypt.version>
         <atlantafx.version>2.1.0</atlantafx.version>
         <slf4j.version>2.0.20</slf4j.version>
 
         <junit.version>6.1.3</junit.version>
-        <zonky.version>2.2.2</zonky.version>
-        <zonky.binaries.version>17.11.0</zonky.binaries.version>
-        <flyway.version>13.12.2</flyway.version>
+        <zonky.version>2.2.3</zonky.version>
+        <zonky.binaries.version>17.12.0</zonky.binaries.version>
+        <flyway.version>13.13.0</flyway.version>
     </properties>
 
     <dependencyManagement>
